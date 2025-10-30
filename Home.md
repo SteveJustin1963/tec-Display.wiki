@@ -22,7 +22,7 @@
 - CRT Display
 - https://www.industrialalchemy.org/tubepage.php?item=10&user=0
 - https://github.com/SteveJustin1963/tec-OLD
-- 
+- http://www.sparkbangbuzz.com/crt/crt6.htm
 
 
 ## Ref
